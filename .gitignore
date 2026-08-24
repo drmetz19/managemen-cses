@@ -1,0 +1,6 @@
+# cses-app has its own separate git repo and Vercel deployment
+cses-app/
+
+# OS
+.DS_Store
+Thumbs.db
